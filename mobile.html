@@ -63,8 +63,7 @@
             // 蛋糕雨参数
             cakeRain:{
                 // 下落的表情/图标集合（会随机选择）
-                icons:['🍰','🎂'],
-                // 生成间隔（毫秒，越小越密集）
+      icons: ['🍰', '🎂','🎉','🎊','🎈','🥳'],                 // 生成间隔（毫秒，越小越密集）
                 intervalMs:300,
                 // 初始喷发数量（进入时快速填充屏幕）
                 initialBurst:20,
@@ -95,7 +94,7 @@
             // 绘制与动效节奏
             timing:{
                 // 速度系数：fast(ms) = max(16, ms * speedFactor)，值越大动画越慢
-                speedFactor:8.0
+                speedFactor:6.0
             }
         };
         function isMobile(){ return (window.innerWidth||0) < 769; }
